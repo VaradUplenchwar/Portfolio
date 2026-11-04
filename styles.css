@@ -761,6 +761,79 @@ button, input, textarea {
    6. Experience & Achievements
    ========================================================================== */
 
+.hackathon-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    margin-top: 1rem;
+}
+
+.hackathon-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 22px 16px;
+    border-bottom: 1px solid var(--border-color);
+    transition: background 0.2s ease;
+}
+
+.hackathon-item:hover {
+    background: var(--surface-secondary);
+}
+
+.hackathon-number {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    padding-top: 3px;
+}
+
+.hackathon-details {
+    flex: 1;
+}
+
+.hackathon-details h4 {
+    margin: 0 0 8px;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.hackathon-details p {
+    margin: 0 0 8px;
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--text-secondary);
+}
+
+.hackathon-details a {
+    font-size: 13px;
+    color: var(--text-primary);
+    text-decoration: underline;
+}
+
+.achievement-tag {
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    border: 1px solid var(--border-color);
+    padding: 5px 10px;
+    border-radius: 20px;
+    white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+    .hackathon-item {
+        gap: 10px;
+        padding: 18px 8px;
+    }
+
+    .achievement-tag {
+        font-size: 10px;
+        padding: 4px 7px;
+    }
+}
+
 .experience-grid {
   display: grid;
   grid-template-columns: 1fr;
