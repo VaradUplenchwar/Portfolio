@@ -836,20 +836,19 @@ button, input, textarea {
 
 .experience-grid {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: 1fr 1fr;
   gap: 2rem;
+align-items:start;
 }
 
-@media (min-width: 900px) {
+@media (min-width: 768px) {
   .experience-grid {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr;
   }
 }
 
 .experience-subgroup {
-  display: flex;
-  flex-direction: column;
-  gap: 1.25rem;
+  min-width:0;
 }
 
 .subgroup-title {
