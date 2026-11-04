@@ -1,0 +1,1034 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Varad Uplenchwar — Computer Science Student &amp; Web Developer</title>
+    <meta
+      name="description"
+      content="Production-grade portfolio for Varad Uplenchwar, Computer Science Student, Web Developer, and AIML Explorer based in Nagpur, India."
+    />
+    <meta property="og:title" content="Varad Uplenchwar — CS Student &amp; Web Developer" />
+    <meta
+      property="og:description"
+      content="I build practical web applications and explore AI/ML through hands-on projects."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+
+  <body>
+    <!-- Accessibility Skip Link -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- ======================================================================
+         1. Sticky Navigation
+         ====================================================================== -->
+    <header class="site-header" role="banner">
+      <div class="container nav-container">
+        <!-- Zone 1: Brand Wordmark -->
+        <a href="#hero" class="nav-brand" aria-label="Varad Uplenchwar Home">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span>Varad Uplenchwar</span>
+        </a>
+
+        <!-- Zone 2: Navigation Links (ScrollSpy target) -->
+        <nav class="nav-links" aria-label="Primary Navigation">
+          <a href="#skills" class="nav-link">Skills</a>
+          <a href="#experience" class="nav-link">Experience</a>
+          <a href="#github-highlights" class="nav-link">GitHub</a>
+          <a href="#education" class="nav-link">Education</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <!-- Zone 3: Actions (Theme switch + Resume CTA + Mobile trigger) -->
+        <div class="nav-actions">
+          <!-- Theme Toggle -->
+          <button
+            type="button"
+            id="theme-toggle"
+            class="theme-toggle-btn"
+            aria-label="Toggle dark/light theme"
+            title="Toggle theme"
+          >
+            <!-- Moon icon (active in dark mode) -->
+            <svg
+              class="theme-icon-dark"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+            </svg>
+            <!-- Sun icon (active in light mode) -->
+            <svg
+              class="theme-icon-light"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2"></path>
+              <path d="M12 20v2"></path>
+              <path d="m4.93 4.93 1.41 1.41"></path>
+              <path d="m17.66 17.66 1.41 1.41"></path>
+              <path d="M2 12h2"></path>
+              <path d="M20 12h2"></path>
+              <path d="m6.34 17.66-1.41 1.41"></path>
+              <path d="m19.07 4.93-1.41 1.41"></path>
+            </svg>
+          </button>
+
+          <!-- Desktop Navigation Download Résumé CTA -->
+          <a
+            href="/Varad_Uplenchwar_Resume.pdf"
+            download="Varad_Uplenchwar_Resume.pdf"
+            class="btn btn-secondary btn-sm"
+            aria-label="Download Varad Uplenchwar Résumé"
+          >
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <span>Résumé</span>
+          </a>
+
+          <!-- Mobile Hamburger Menu Button -->
+          <button
+            type="button"
+            id="mobile-menu-btn"
+            class="mobile-menu-btn"
+            aria-label="Open mobile menu"
+            aria-expanded="false"
+          >
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <line x1="4" x2="20" y1="12" y2="12"></line>
+              <line x1="4" x2="20" y1="6" y2="6"></line>
+              <line x1="4" x2="20" y1="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Drawer Navigation -->
+    <div id="mobile-nav-drawer" class="mobile-nav-drawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation Menu">
+      <a href="#skills" class="mobile-nav-link">Skills &amp; Evidence</a>
+      <a href="#experience" class="mobile-nav-link">Experience &amp; Achievements</a>
+      <a href="#github-highlights" class="mobile-nav-link">GitHub Highlights</a>
+      <a href="#education" class="mobile-nav-link">Education</a>
+      <a href="#contact" class="mobile-nav-link">Contact</a>
+      <a
+        href="/Varad_Uplenchwar_Resume.pdf"
+        download="Varad_Uplenchwar_Resume.pdf"
+        class="btn btn-primary"
+        style="margin-top: 0.5rem;"
+      >
+        Download Résumé (.PDF)
+      </a>
+    </div>
+
+    <!-- Main Content Landmark -->
+    <main id="main-content">
+      <!-- ======================================================================
+           2. Hero / Introduction
+           ====================================================================== -->
+      <section id="hero" class="hero-section" aria-labelledby="hero-title">
+        <div class="hero-grid-bg" aria-hidden="true"></div>
+        <div class="container">
+          <div class="hero-content">
+            <!-- Eyebrow & Currently Building Pill -->
+            <div class="hero-eyebrow-container">
+              <span class="hero-eyebrow">Computer Science Student · Web Developer · AIML Explorer</span>
+              <div class="hero-status-pill" role="status">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span>Open to Internships &amp; Collaborations</span>
+              </div>
+            </div>
+
+            <!-- Large Headline -->
+            <h1 id="hero-title" class="hero-name">Varad Uplenchwar</h1>
+
+            <!-- Positioning Line -->
+            <p class="hero-positioning">
+              I build practical web applications and explore AI/ML through hands-on projects.
+            </p>
+
+            <!-- Supporting Paragraph -->
+            <p class="hero-supporting">
+              Undergraduate Computer Science engineer focusing on scalable front-end systems,
+              accessible user interfaces, and algorithmic problem-solving. Bridging clean software
+              architecture with practical machine learning tools to deliver reliable software solutions.
+            </p>
+
+            <!-- Primary, Secondary CTAs -->
+            <div class="hero-actions">
+              <a href="#github-highlights" class="btn btn-primary">
+                <span>View GitHub Highlights</span>
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="m6 9 6 6 6-6"></path>
+                </svg>
+              </a>
+
+              <a
+                href="/Varad_Uplenchwar_Resume.pdf"
+                download="Varad_Uplenchwar_Resume.pdf"
+                class="btn btn-secondary"
+                aria-label="Download Varad Uplenchwar Résumé PDF"
+              >
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                <span>Download Résumé</span>
+              </a>
+            </div>
+
+            <!-- Tertiary Links (GitHub, LinkedIn, Email) -->
+            <div class="hero-tertiary">
+              <a
+                href="https://github.com/varaduplenchwar"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="tertiary-link"
+                aria-label="GitHub Profile (opens in new tab)"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                  <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                </svg>
+                <span>GitHub</span>
+              </a>
+
+              <a
+                href="[LINKEDIN URL]"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="tertiary-link"
+                aria-label="LinkedIn Profile (opens in new tab)"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                  <rect width="4" height="12" x="2" y="9"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+                <span>LinkedIn</span>
+              </a>
+
+              <a
+                href="mailto:varaduplenchwar@gmail.com"
+                class="tertiary-link"
+                aria-label="Send email to varaduplenchwar@gmail.com"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+                <span>varaduplenchwar@gmail.com</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================================================================
+           3. Skills with Evidence
+           ====================================================================== -->
+      <section id="skills" class="section" aria-labelledby="skills-heading">
+        <div class="container">
+          <header class="section-header">
+            <span class="section-eyebrow">Technical Competence</span>
+            <h2 id="skills-heading" class="section-title">Skills with Evidence</h2>
+            <p class="section-subtitle">
+              Every technical claim is backed by concrete implementation examples, projects, and
+              practical experience rather than arbitrary percentage bars.
+            </p>
+          </header>
+
+          <div class="skills-wrapper">
+            <!-- 1. Languages -->
+            <div class="skill-category-block">
+              <h3 class="skill-category-title">Languages</h3>
+              <div class="skills-grid">
+                <div class="skill-card">
+                  <div class="skill-header">
+                    <span class="skill-name">C++</span>
+                    <span class="skill-level">Confident</span>
+                  </div>
+                  <p class="skill-evidence">
+                    Primary language for solving Data Structures &amp; Algorithms problems; utilized for memory management, pointers, and STL containers.
+                  </p>
+                  <a href="#github-highlights" class="skill-link">View in DSA Repositories →</a>
+                </div>
+
+                <div class="skill-card">
+                  <div class="skill-header">
+                    <span class="skill-name">JavaScript (ES6+)</span>
+                    <span class="skill-level">Confident</span>
+                  </div>
+                  <p class="skill-evidence">
+                    Used to build interactive UI components, event handlers, client-side filtering, and asynchronous DOM manipulations in web projects.
+                  </p>
+                  <a href="#github-highlights" class="skill-link">View in Web Repositories →</a>
+                </div>
+
+                <div class="skill-card">
+                  <div class="skill-header">
+                    <span class="skill-name">Python</span>
+                    <span class="skill-level">Practical use</span>
+                  </div>
+                  <p class="skill-evidence">
+                    Employed for data preprocessing, scripting, and training machine learning pipelines using Scikit-Learn and NumPy.
+                  </p>
+                  <a href="#github-highlights" class="skill-link">View in AIML Repositories →</a>
+                </div>
+
+                <div class="skill-card">
+                  <div class="skill-header">
+                    <span class="skill-name">SQL</span>
+                    <span class="skill-level">Practical use</span>
+                  </div>
+                  <p class="skill-evidence">
+                    Written relational queries, schema constraints, joins, and aggregations for academic database coursework and CRUD backends.
+                  </p>
+                  <a href="#education" class="skill-link">Referenced in DBMS Coursework →</a>
+                </div>
+
+                <div class="skill-card">
+                  <div class="skill-header">
+                    <span class="skill-name">Java</span>
+                    <span class="skill-level">Foundations</span>
+                  </div>
+                  <p class="skill-evidence">
+                    Applied object-oriented programming paradigms, polymorphism, and interface abstraction during core academic coursework.
+                  </p>
+                  <a href="#education" class="skill-link">Referenced in OOP Coursework →</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- 2. Web Development -->
+            <div class="skill-category-block">
+              <h3 class="skill-category-title">Web Development</h3>
+              <div class="skills-grid">
+                <div class="skill-card">
+                  <div class="skill-header">
+                    <span class="skill-name">HTML5 &amp; Semantic Web</span>
+                    <span class="skill-level">Advanced</span>
+                  </div>
+                  <p class="skill-evidence">
+                    Crafting accessible, semantic markup (landmarks, heading hierarchies, ARIA tags, and form controls) that passes automated audit tests.
+                  </p>
+                  <a href="#hero" class="skill-link">Demonstrated on this portfolio →</a>
+                </div>
+
+                <div class="skill-card">
+                  <div class="skill-header">
+                    <span class="skill-name">CSS3 &amp; Responsive Layouts</span>
+                    <span class="skill-level">Confident</span>
+                  </div>
+                  <p class="skill-evidence">
+                    Implemented custom CSS custom properties (variables), Grid, Flexbox, media queries, and dark/light mode switching without layout shift.
+                  </p>
+                  <a href="#hero" class="skill-link">Demonstrated on this portfolio →</a>
+                </div>
+
+                <div class="skill-card">
+                  <div class="skill-header">
+                    <span class="skill-name">React</span>
+                    <span class="skill-level">Practical use</span>
+                  </div>
+                  <p class="skill-evidence">
+                    Built component-driven interfaces utilizing hooks (`useState`, `useEffect`, `useCallback`), custom state lifting, and modular styling.
+                  </p>
+                  <a href="#github-highlights" class="skill-link">View in Web Repositories →</a>
+                </div>
+
+                <div class="skill-card">
+                  <div class="skill-header">
+                    <span class="skill-name">RESTful APIs</span>
+                    <span class="skill-level">Practical use</span>
+                  </div>
+                  <p class="skill-evidence">
+                    Connected front-end clients to backend endpoints using `fetch` and async/await with robust error handling and status code verification.
+                  </p>
+                  <a href="#github-highlights" class="skill-link">View in API Repositories →</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- 3. DSA & Problem Solving -->
+            <div class="skill-category-block">
+              <h3 class="skill-category-title">DSA &amp; Problem Solving</h3>
+              <div class="skills-grid">
+                <div class="skill-card">
+                  <div class="skill-header">
+                    <span class="skill-name">Data Structures</span>
+                    <span class="skill-level">Confident</span>
+                  </div>
+                  <p class="skill-evidence">
+                    Routine implementation and analysis of Arrays, Strings, Linked Lists, Stacks, Queues, Trees, Heaps, and Hash Tables.
+                  </p>
+                  <a href="#experience" class="skill-link">View Coding Profiles →</a>
+                </div>
+
+                <div class="skill-card">
+                  <div class="skill-header">
+                    <span class="skill-name">Algorithms</span>
+                    <span class="skill-level">Confident</span>
+                  </div>
+                  <p class="skill-evidence">
+                    Proficient with Binary Search, Two Pointers, Sliding Window, Recursion, Dynamic Programming, and Graph Traversals (BFS/DFS).
+                  </p>
+                  <a href="#experience" class="skill-link">View Coding Profiles →</a>
+                </div>
+
+                <div class="skill-card">
+                  <div class="skill-header">
+                    <span class="skill-name">Time &amp; Space Complexity</span>
+                    <span class="skill-level">Confident</span>
+                  </div>
+                  <p class="skill-evidence">
+                    Evaluating Big-O asymptotic bounds for algorithm bottlenecks, trade-offs between memory footprints and processing runtimes.
+                  </p>
+                  <a href="#github-highlights" class="skill-link">View in DSA Repositories →</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- 4. Tools & Workflow -->
+            <div class="skill-category-block">
+              <h3 class="skill-category-title">Tools &amp; Workflow</h3>
+              <div class="skills-grid">
+                <div class="skill-card">
+                  <div class="skill-header">
+                    <span class="skill-name">Git &amp; GitHub</span>
+                    <span class="skill-level">Confident</span>
+                  </div>
+                  <p class="skill-evidence">
+                    Managing feature branches, conventional commits, pull requests, merge conflict resolutions, and GitHub Pages deployments.
+                  </p>
+                  <a href="#github-highlights" class="skill-link">View GitHub Work →</a>
+                </div>
+
+                <div class="skill-card">
+                  <div class="skill-header">
+                    <span class="skill-name">VS Code &amp; Linux CLI</span>
+                    <span class="skill-level">Confident</span>
+                  </div>
+                  <p class="skill-evidence">
+                    Proficient in Unix bash environments, package managers (`npm`), terminal automation scripts, and debugging tools.
+                  </p>
+                  <a href="#github-highlights" class="skill-link">View in GitHub Repositories →</a>
+                </div>
+
+                <div class="skill-card">
+                  <div class="skill-header">
+                    <span class="skill-name">Postman &amp; Browser DevTools</span>
+                    <span class="skill-level">Practical use</span>
+                  </div>
+                  <p class="skill-evidence">
+                    Inspecting network waterfall requests, console performance timelines, DOM reflows, and mocking HTTP status codes.
+                  </p>
+                  <a href="#github-highlights" class="skill-link">View in Web Repositories →</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- 5. Currently Learning -->
+            <div class="skill-category-block">
+              <h3 class="skill-category-title">Currently Learning</h3>
+              <div class="skills-grid">
+                <div class="skill-card">
+                  <div class="skill-header">
+                    <span class="skill-name">Deep Learning &amp; Neural Nets</span>
+                    <span class="skill-level">Foundations</span>
+                  </div>
+                  <p class="skill-evidence">
+                    Exploring PyTorch architectures, loss function optimization, backpropagation mechanics, and model evaluation metrics.
+                  </p>
+                  <span style="font-family: var(--font-mono); font-size: 0.6875rem; color: var(--text-muted);">Current Focus Topic</span>
+                </div>
+
+                <div class="skill-card">
+                  <div class="skill-header">
+                    <span class="skill-name">TypeScript Strict Mode &amp; Next.js</span>
+                    <span class="skill-level">Foundations</span>
+                  </div>
+                  <p class="skill-evidence">
+                    Studying advanced generic typings, utility types, server components, and static generation paradigms for web applications.
+                  </p>
+                  <span style="font-family: var(--font-mono); font-size: 0.6875rem; color: var(--text-muted);">Current Focus Topic</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================================================================
+           6. Experience, Activities, and Achievements
+           ====================================================================== -->
+      <section id="experience" class="section" aria-labelledby="exp-heading">
+        <div class="container">
+          <header class="section-header">
+            <span class="section-eyebrow">Track Record</span>
+            <h2 id="exp-heading" class="section-title">Experience &amp; Achievements</h2>
+            <p class="section-subtitle">
+              Academic contributions, leadership roles, certifications, and competitive programming
+              benchmarks.
+            </p>
+          </header>
+
+          <div class="experience-grid">
+            <!-- Left Column: Experience, Hackathons, Internships, Open Source -->
+            <div class="experience-subgroup">
+              <h3 class="subgroup-title">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="7" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+                <span>Practical Experience &amp; Internships</span>
+              </h3>
+
+              <div class="experience-card">
+                <div class="exp-header">
+                  <div class="exp-role-row">
+                    <h4 class="exp-role">[INTERNSHIP TITLE / WEB DEVELOPER INTERN]</h4>
+                    <span class="exp-date">[DATES: e.g., Jun 2024 – Aug 2024 / ONGOING]</span>
+                  </div>
+                  <span class="exp-org">[ORGANIZATION / COMPANY NAME, Nagpur, India]</span>
+                </div>
+                <p class="exp-outcome">Outcome: [Delivered responsive web features and resolved production bugs].</p>
+                <ul class="exp-bullets">
+                  <li class="exp-bullet">Engineered modular UI interfaces adhering to responsive design standards across mobile and desktop.</li>
+                  <li class="exp-bullet">Collaborated with mentors using Git workflows, attending stand-ups, and conducting code reviews.</li>
+                  <li class="exp-bullet">Optimized client-side rendering bottlenecks to enhance page loading times.</li>
+                </ul>
+              </div>
+
+              <!-- Hackathons Subsection (With Tasteful Empty State) -->
+              <h3 class="subgroup-title" style="margin-top: 1rem;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                <span>Hackathons &amp; Competitions</span>
+              </h3>
+
+              <div class="empty-state-card">
+                <p class="empty-state-text">
+                  Currently preparing for upcoming hackathons and engineering competitions. Recent open-source repositories and development work are showcased below in
+                  <a href="#github-highlights" style="text-decoration: underline; color: var(--text-primary); font-weight: 600;">GitHub Highlights</a>.
+                </p>
+              </div>
+
+              <!-- Open-Source Subsection -->
+              <h3 class="subgroup-title" style="margin-top: 1rem;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="m4.93 4.93 4.24 4.24"></path><path d="m14.83 9.17 4.24-4.24"></path><path d="m14.83 14.83 4.24 4.24"></path><path d="m9.17 14.83-4.24 4.24"></path><circle cx="12" cy="12" r="4"></circle></svg>
+                <span>Open-Source Contributions</span>
+              </h3>
+
+              <div class="experience-card">
+                <div class="exp-header">
+                  <div class="exp-role-row">
+                    <h4 class="exp-role">Open-Source Contributor</h4>
+                    <span class="exp-date">[YEAR: e.g., 2024 – Present]</span>
+                  </div>
+                  <span class="exp-org">[COMMUNITY REPOSITORIES / GITHUB PROJECTS]</span>
+                </div>
+                <p class="exp-outcome">Outcome: [Submitted pull requests resolving documentation errors, UI bugs, and test assertions].</p>
+                <ul class="exp-bullets">
+                  <li class="exp-bullet">Reviewed open community issues, reproduced edge-case bugs, and proposed clean patch fixes.</li>
+                  <li class="exp-bullet">Maintained strict adherence to community contributor guidelines and linting rules.</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Right Column: Leadership, Certifications, Awards, Coding Profiles -->
+            <div class="experience-subgroup">
+              <h3 class="subgroup-title">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                <span>College Clubs &amp; Leadership</span>
+              </h3>
+
+              <div class="experience-card">
+                <div class="exp-header">
+                  <div class="exp-role-row">
+                    <h4 class="exp-role">[CLUB ROLE: e.g., Technical Team Member / Coordinator]</h4>
+                    <span class="exp-date">[DATES: e.g., 2023 – Present]</span>
+                  </div>
+                  <span class="exp-org">[COLLEGE TECHNICAL CLUB / ACM / IEEE STUDENT CHAPTER, Nagpur]</span>
+                </div>
+                <p class="exp-outcome">Outcome: [Organized coding workshops and mentored junior students].</p>
+                <ul class="exp-bullets">
+                  <li class="exp-bullet">Co-hosted workshops introducing peers to web development fundamentals and Git version control.</li>
+                  <li class="exp-bullet">Assisted in coordinating technical quizzes and competitive programming sessions.</li>
+                </ul>
+              </div>
+
+              <!-- Certifications & Awards -->
+              <h3 class="subgroup-title" style="margin-top: 1rem;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"></circle><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path></svg>
+                <span>Certifications &amp; Awards</span>
+              </h3>
+
+              <div class="experience-card">
+                <div class="exp-header">
+                  <div class="exp-role-row">
+                    <h4 class="exp-role">[CERTIFICATION NAME: e.g., Web Development / Python Specialization]</h4>
+                    <span class="exp-date">[ISSUE DATE]</span>
+                  </div>
+                  <span class="exp-org">[ISSUING PLATFORM: Coursera / HackerRank / NPTEL]</span>
+                </div>
+                <p class="exp-outcome">Outcome: [Mastered verified skills in software development and database fundamentals].</p>
+                <a href="[CREDENTIAL LINK]" target="_blank" rel="noopener noreferrer" class="exp-link">
+                  <span>Verify Credential</span>
+                  <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                </a>
+              </div>
+
+              <!-- Coding Profiles Subsection -->
+              <h3 class="subgroup-title" style="margin-top: 1rem;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                <span>Competitive Coding Profiles</span>
+              </h3>
+
+              <div class="profiles-row">
+                <a href="[LEETCODE PROFILE URL]" target="_blank" rel="noopener noreferrer" class="profile-chip" aria-label="LeetCode Profile">
+                  <span class="profile-platform">LeetCode</span>
+                  <span class="profile-handle">[HANDLE / STATS]</span>
+                </a>
+                <a href="[GEEKSFORGEEKS PROFILE URL]" target="_blank" rel="noopener noreferrer" class="profile-chip" aria-label="GeeksforGeeks Profile">
+                  <span class="profile-platform">GeeksforGeeks</span>
+                  <span class="profile-handle">[HANDLE / STATS]</span>
+                </a>
+                <a href="[CODEFORCES PROFILE URL]" target="_blank" rel="noopener noreferrer" class="profile-chip" aria-label="Codeforces Profile">
+                  <span class="profile-platform">Codeforces</span>
+                  <span class="profile-handle">[HANDLE / STATS]</span>
+                </a>
+                <a href="[HACKERRANK PROFILE URL]" target="_blank" rel="noopener noreferrer" class="profile-chip" aria-label="HackerRank Profile">
+                  <span class="profile-platform">HackerRank</span>
+                  <span class="profile-handle">[HANDLE / STATS]</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================================================================
+           7. GitHub Highlights
+           ====================================================================== -->
+      <section id="github-highlights" class="section" aria-labelledby="github-heading">
+        <div class="container">
+          <header class="section-header">
+            <span class="section-eyebrow">Open Repositories</span>
+            <h2 id="github-heading" class="section-title">Selected GitHub Work</h2>
+            <p class="section-subtitle">
+              Curated public repositories featuring algorithm libraries, web applications, and developer
+              toolkits. Direct links to live repositories.
+            </p>
+          </header>
+
+          <!-- Dynamic GitHub Stats & Live Sync Strip -->
+          <div class="github-stats-container">
+            <div class="github-stats-strip" id="github-stats-strip">
+              <div class="github-stat-item">
+                <span class="github-stat-value tabular-nums" id="gh-total-repos">—</span>
+                <span class="github-stat-label">Public Repos</span>
+              </div>
+              <div class="github-stat-item">
+                <span class="github-stat-value tabular-nums" id="gh-total-stars">—</span>
+                <span class="github-stat-label">Total Stars</span>
+              </div>
+              <div class="github-stat-item">
+                <span class="github-stat-value tabular-nums" id="gh-contributions">—</span>
+                <span class="github-stat-label" id="gh-contributions-label">Contributions</span>
+              </div>
+              <div class="github-stat-item">
+                <span class="github-stat-value tabular-nums" id="gh-latest-update">—</span>
+                <span class="github-stat-label">Latest Activity</span>
+              </div>
+            </div>
+
+            <div class="github-sync-status">
+              <span class="github-sync-pill">
+                <span class="sync-dot" id="gh-sync-dot"></span>
+                <span id="gh-sync-text">Connecting to GitHub API...</span>
+              </span>
+              <button
+                type="button"
+                id="gh-refresh-btn"
+                class="gh-refresh-btn"
+                aria-label="Refresh GitHub live statistics"
+                title="Refresh GitHub statistics"
+              >
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"></path>
+                </svg>
+                <span>Sync Now</span>
+              </button>
+            </div>
+
+            <!-- Fallback State Notice (Displays when rate-limited or offline) -->
+            <div id="gh-fallback-notice" class="github-fallback-notice" style="display: none;" role="status">
+              <div class="fallback-content">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="12" y1="8" x2="12" y2="12"></line>
+                  <line x1="12" y1="16" x2="12.01" y2="16"></line>
+                </svg>
+                <span id="gh-fallback-msg">
+                  GitHub unauthenticated API rate limit reached (60 requests/hr). Displaying curated verified repository snapshot.
+                </span>
+              </div>
+              <a href="https://github.com/varaduplenchwar" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                View on GitHub ↗
+              </a>
+            </div>
+          </div>
+
+          <div class="github-grid" id="github-repos-grid">
+            <!-- Repo 1 -->
+            <article class="github-card">
+              <div>
+                <a href="https://github.com/varaduplenchwar/[REPO-NAME-1]" target="_blank" rel="noopener noreferrer" class="github-repo-title">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"></path><path d="M6 6h10"></path><path d="M6 10h10"></path></svg>
+                  <span>[REPO-NAME-1: data-structures-cpp]</span>
+                </a>
+                <p class="github-repo-desc">
+                  Curated implementations of foundational and advanced data structures and algorithms in clean modern C++ with unit tests.
+                </p>
+              </div>
+              <div class="github-meta">
+                <span class="github-lang">
+                  <span class="lang-indicator" style="background-color: #f34b7d;"></span>
+                  <span>C++</span>
+                </span>
+                <span class="tabular-nums">Stars: [COUNT] · Updated [MONTH]</span>
+              </div>
+            </article>
+
+            <!-- Repo 2 -->
+            <article class="github-card">
+              <div>
+                <a href="https://github.com/varaduplenchwar/[REPO-NAME-2]" target="_blank" rel="noopener noreferrer" class="github-repo-title">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"></path><path d="M6 6h10"></path><path d="M6 10h10"></path></svg>
+                  <span>[REPO-NAME-2: web-app-showcase]</span>
+                </a>
+                <p class="github-repo-desc">
+                  Responsive client-side web application built with modern vanilla JavaScript, semantic HTML5, and accessible CSS design tokens.
+                </p>
+              </div>
+              <div class="github-meta">
+                <span class="github-lang">
+                  <span class="lang-indicator" style="background-color: #f1e05a;"></span>
+                  <span>JavaScript</span>
+                </span>
+                <span class="tabular-nums">Stars: [COUNT] · Updated [MONTH]</span>
+              </div>
+            </article>
+
+            <!-- Repo 3 -->
+            <article class="github-card">
+              <div>
+                <a href="https://github.com/varaduplenchwar/[REPO-NAME-3]" target="_blank" rel="noopener noreferrer" class="github-repo-title">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"></path><path d="M6 6h10"></path><path d="M6 10h10"></path></svg>
+                  <span>[REPO-NAME-3: ai-ml-experiments]</span>
+                </a>
+                <p class="github-repo-desc">
+                  Hands-on machine learning experiments, notebooks, data preprocessing pipelines, and model evaluation routines in Python.
+                </p>
+              </div>
+              <div class="github-meta">
+                <span class="github-lang">
+                  <span class="lang-indicator" style="background-color: #3572A5;"></span>
+                  <span>Python</span>
+                </span>
+                <span class="tabular-nums">Stars: [COUNT] · Updated [MONTH]</span>
+              </div>
+            </article>
+
+            <!-- Repo 4 -->
+            <article class="github-card">
+              <div>
+                <a href="https://github.com/varaduplenchwar/[REPO-NAME-4]" target="_blank" rel="noopener noreferrer" class="github-repo-title">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"></path><path d="M6 6h10"></path><path d="M6 10h10"></path></svg>
+                  <span>[REPO-NAME-4: cli-utility-tools]</span>
+                </a>
+                <p class="github-repo-desc">
+                  Command-line developer utility script for directory scaffolding, conventional commits, and automated workspace setup.
+                </p>
+              </div>
+              <div class="github-meta">
+                <span class="github-lang">
+                  <span class="lang-indicator" style="background-color: #3178c6;"></span>
+                  <span>TypeScript</span>
+                </span>
+                <span class="tabular-nums">Stars: [COUNT] · Updated [MONTH]</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================================================================
+           8. Education Section
+           ====================================================================== -->
+      <section id="education" class="section" aria-labelledby="edu-heading">
+        <div class="container">
+          <header class="section-header">
+            <span class="section-eyebrow">Academic Background</span>
+            <h2 id="edu-heading" class="section-title">Education</h2>
+            <p class="section-subtitle">
+              Formal computer science and engineering coursework, foundational principles, and academic
+              standing.
+            </p>
+          </header>
+
+          <article class="education-card">
+            <div class="edu-top-row">
+              <h3 class="edu-degree">Bachelor of Technology (B.Tech) in Computer Science &amp; Engineering</h3>
+              <span class="edu-period">[2022 – 2026 / EXPECTED GRADUATION]</span>
+            </div>
+
+            <p class="edu-institution">
+              [COLLEGE / UNIVERSITY NAME], Nagpur, Maharashtra, India
+            </p>
+
+            <div class="outcome-box" style="margin-top: 0;">
+              <strong style="color: var(--text-primary); font-size: 0.8125rem;">Academic Standing:</strong>
+              <span style="font-size: 0.8125rem; color: var(--text-secondary);">
+                [CGPA / PERCENTAGE: e.g., Current CGPA: X.X / 10.0 or First Class with Distinction].
+              </span>
+            </div>
+
+            <div class="edu-courses-block">
+              <span class="edu-courses-label">Key Relevant Coursework:</span>
+              <div class="edu-courses-list">
+                <span class="edu-course-item">Data Structures &amp; Algorithms</span>
+                <span class="edu-course-item">Object-Oriented Programming (Java/C++)</span>
+                <span class="edu-course-item">Database Management Systems (DBMS)</span>
+                <span class="edu-course-item">Operating Systems</span>
+                <span class="edu-course-item">Computer Networks</span>
+                <span class="edu-course-item">Software Engineering &amp; Design</span>
+                <span class="edu-course-item">Machine Learning &amp; AI Fundamentals</span>
+                <span class="edu-course-item">Theory of Computation</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ======================================================================
+           9. Contact / Call to Action
+           ====================================================================== -->
+      <section id="contact" class="section" aria-labelledby="contact-heading">
+        <div class="container">
+          <div class="contact-layout">
+            <!-- Left Column: Clear Pitch & Direct Channels -->
+            <div class="contact-pitch">
+              <div>
+                <span class="section-eyebrow">Get in Touch</span>
+                <h2 id="contact-heading" class="contact-title">Let’s build something.</h2>
+                <p class="contact-subtitle" style="margin-top: 0.75rem;">
+                  Open to internships, freelance-style projects, and collaborations. Whether you have
+                  a question about my projects or want to discuss technical roles, feel free to reach out.
+                </p>
+              </div>
+
+              <!-- Location & Timezone -->
+              <div class="contact-location">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                <span>Nagpur, India · IST (UTC+5:30)</span>
+              </div>
+
+              <!-- One-Click Copy Email Affordance -->
+              <div class="copy-email-box">
+                <span>varaduplenchwar@gmail.com</span>
+                <button
+                  type="button"
+                  class="copy-btn copy-email-btn"
+                  data-email="varaduplenchwar@gmail.com"
+                  aria-label="Copy email address to clipboard"
+                >
+                  Copy Email
+                </button>
+              </div>
+
+              <!-- Direct Buttons -->
+              <div class="contact-quick-buttons">
+                <a href="mailto:varaduplenchwar@gmail.com" class="btn btn-primary btn-sm">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+                  <span>Send Direct Email</span>
+                </a>
+
+                <a
+                  href="/Varad_Uplenchwar_Resume.pdf"
+                  download="Varad_Uplenchwar_Resume.pdf"
+                  class="btn btn-secondary btn-sm"
+                  aria-label="Download Varad Uplenchwar Résumé"
+                >
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                  <span>Download Résumé</span>
+                </a>
+
+                <a href="https://github.com/varaduplenchwar" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" aria-label="GitHub Profile">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg>
+                  <span>GitHub</span>
+                </a>
+
+                <a href="[LINKEDIN URL]" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" aria-label="LinkedIn Profile">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                  <span>LinkedIn</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Right Column: Simple Contact Form with Validation -->
+            <div class="contact-form-container">
+              <form id="contact-form" class="contact-form" novalidate aria-label="Contact message form">
+                <div class="form-group">
+                  <label for="contact-name" class="form-label">Your Name</label>
+                  <input
+                    type="text"
+                    id="contact-name"
+                    name="name"
+                    class="form-input"
+                    placeholder="e.g. Alex Morgan"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-email" class="form-label">Your Email</label>
+                  <input
+                    type="email"
+                    id="contact-email"
+                    name="email"
+                    class="form-input"
+                    placeholder="alex@company.com"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-message" class="form-label">Message</label>
+                  <textarea
+                    id="contact-message"
+                    name="message"
+                    class="form-textarea"
+                    placeholder="Describe your project, team opportunity, or inquiry..."
+                    required
+                  ></textarea>
+                </div>
+
+                <div id="form-feedback" class="form-feedback" role="alert" aria-live="polite"></div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%;">
+                  <span>Send Message</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" x2="11" y1="2" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ======================================================================
+         10. Footer
+         ====================================================================== -->
+    <footer class="site-footer" role="contentinfo">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <span>Varad Uplenchwar</span>
+            <span style="display: block; font-size: 0.8125rem; font-weight: 400; color: var(--text-muted); margin-top: 0.25rem;">
+              Computer Science Student · Nagpur, India
+            </span>
+          </div>
+
+          <nav class="footer-links" aria-label="Footer Navigation">
+            <a href="https://github.com/varaduplenchwar" target="_blank" rel="noopener noreferrer" class="footer-link">GitHub</a>
+            <a href="[LINKEDIN URL]" target="_blank" rel="noopener noreferrer" class="footer-link">LinkedIn</a>
+            <a href="mailto:varaduplenchwar@gmail.com" class="footer-link">Email</a>
+            <a href="/Varad_Uplenchwar_Resume.pdf" download="Varad_Uplenchwar_Resume.pdf" class="footer-link">Résumé</a>
+          </nav>
+        </div>
+
+        <div class="footer-bottom">
+          <p>
+            &copy; 2026 Varad Uplenchwar. Built with vanilla HTML, modern CSS, and lightweight JavaScript.
+          </p>
+
+          <button type="button" id="back-to-top" class="back-to-top-btn" aria-label="Back to top of page">
+            <span>Back to top</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m18 15-6-6-6 6"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Vanilla JavaScript -->
+    <script src="/script.js"></script>
+  </body>
+</html>
