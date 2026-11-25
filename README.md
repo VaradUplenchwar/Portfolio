@@ -111,8 +111,18 @@ Rebuild the personal engineering portfolio into a modern, production-grade websi
    - Sticky nav elevation and active link scroll-spy
    - Project category filtering (All, Web, AIML, DSA, Tools)
    - Dark/Light mode toggle with persistence
-   - Contact form validation and interactive submission feedback
+   - Contact form disabled until a backend is configured
    - Copy email to clipboard utility with toast indicator
    - Mobile navigation drawer toggle
    - Back to top button
+
+## Deployment
+
+Build with `npm run build` and publish the generated `dist` directory on Netlify or Vercel. The Vite configuration emits the custom 404 page, favicon, social preview, sitemap, and robots file into that output. Update the `SITE_ORIGIN` constant in `vite.config.ts` when moving to a custom domain.
+
+Security headers are configured for both hosts in `_headers` and `vercel.json`. The CSP is intentionally Report-Only until it has been checked on a deploy preview. Retain the HSTS policy supplied by Netlify; do not add `preload` to other host settings.
+
+Contact-form submission is disabled until a real backend is chosen. Use the direct email links in the meantime. Add the résumé PDF at the root as `Varad_Uplenchwar_Resume.pdf` before publishing.
+
+For rollback, open the host's deployment history, select the last known-good deployment, and publish/promote it to production. Verify the homepage, headers, résumé, and form state after rollback.
 
